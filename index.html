@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Sebastián Javier Andreozzi">
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+    <title>parcial1PrograIIIDiv132</title>
+  </head>
+  <body>
+    <header>
+        <div><h3>Fruteria</h3></div>
+        <nav>
+          <div id="contenedorDatosAlumno"></div>
+          <input id="barraBusqueda" type="text" placeholder="Buscar...">
+        </nav>
+        <div id="contenedorContadorCarrito"></div>
+    </header>
+    <main>
+      <section class="catalogo">
+        <header>
+          <h2>Nuestras frutas</h2>
+          <div id="contenedorBotonesOrdenar">
+            <span>Ordenar por: </span>  
+            <button onclick="ordenarProductosNombre()">Nombre</button>
+            <button onclick="ordenarProductosPrecio()">Precio</button>
+          </div>
+        </header>
+        <section id="contenedorProductos"></section>
+      </section>
+      <section id="contenedorCarrito"></section>
+      
+    </main>    
+  </body>
+</html>
